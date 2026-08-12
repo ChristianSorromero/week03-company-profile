@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 class CompanyController extends Controller
 {
     public function home() {
-    return view('pages.home');
+    return view('pages.homepage');
 }
 
 public function about() {
