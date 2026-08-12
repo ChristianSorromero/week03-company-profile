@@ -1,58 +1,209 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏍️ Mobloop — Company Profile Website
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Fast. Safe. Reliable.** A modern motorcycle ride-hailing and delivery platform, inspired by Angkas, built to help people move across the city — and move things across the city — without the wait.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 1. Project Title
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**Mobloop: A Motorcycle Transport Company Profile Website**
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Mobloop is a responsive, mobile-first company profile website for a motorcycle transport startup offering ride-hailing, parcel delivery, food delivery, and business logistics services. Built with **Laravel**, **Blade**, and **Tailwind CSS**, the site presents Mobloop's brand, services, and story through a clean, modern, tech-startup-style interface.
+---
 
-## Learning Laravel
+## 2. Introduction  
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### What is a Company Profile Website?  
+A Company Profile Website is an online platform that represents a business, showcasing its identity, services, mission, and contact details. It serves as a digital presence where customers can learn more about the company.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Why businesses need one  
+Businesses need a company profile website to establish credibility, improve visibility, and connect with customers. It acts as a marketing tool that is accessible anytime and anywhere.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### Purpose of the project  
+The purpose of this project is to develop a professional company profile website for **Mobloop**, a motorcycle transport service similar to Angkas. The website highlights the company’s services, background, and contact information using Laravel’s MVC architecture.
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 3. Objectives  
 
-```bash
-composer require laravel/boost --dev
+- To create a responsive and user-friendly company profile website  
+- To implement Laravel MVC architecture effectively  
+- To demonstrate routing, controllers, and Blade templating  
+- To showcase Mobloop’s services and brand identity  
+- To apply clean UI/UX design principles  
 
-php artisan boost:install
+---
+
+## 4. MVC Architecture  
+
+### What is MVC?  
+MVC (Model-View-Controller) is a design pattern that separates an application into three main components:  
+- **Model** – handles data and business logic  
+- **View** – displays the UI  
+- **Controller** – processes user input and connects Model & View  
+
+### Why Laravel uses MVC  
+Laravel uses MVC to organize code efficiently, making applications easier to maintain, scale, and debug.
+
+### Advantages of MVC  
+- Separation of concerns  
+- Easier debugging and maintenance  
+- Scalable architecture  
+- Reusable components  
+
+### Simple Diagram  
+
+```
+Browser
+   │
+   ▼
+Route
+   │
+   ▼
+Controller
+   │
+   ▼
+Blade View
+   │
+   ▼
+Response to Browser
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## 5. Laravel Routing  
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### What is Routing?  
+Routing defines how URLs are handled in the application and connects them to specific controller actions.
 
-## Code of Conduct
+### Named Routes  
+Named routes allow easier referencing of routes within the application.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### GET Requests  
+GET requests retrieve data from the server and display pages.
 
-## Security Vulnerabilities
+### Route Definitions  
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+![Routes Screenshot](screenshots/route.png)
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 6. Controllers  
+
+### Purpose of Controllers  
+Controllers handle the logic between routes and views.
+
+### Benefits of Controllers  
+- Organizes application logic  
+- Keeps routes clean  
+- Improves code readability  
+
+### Controller Methods  
+
+![Controller Screenshot](screenshots/controller.png)
+
+---
+
+## 7. Blade Templating Engine  
+
+### Blade Layouts  
+Blade allows reusable layouts for consistent UI.
+
+### Blade Components  
+Reusable UI parts like navbar and footer.
+
+### Blade Directives  
+
+![Blade Layout](screenshots/layout.png)
+
+### Key Directives  
+- `@extends` – inherit layout  
+- `@section` – define content  
+- `@yield` – display content  
+- `@include` – include components  
+
+---
+
+## 8. Laravel Folder Structure  
+
+- **app/** – Contains controllers and application logic  
+- **routes/** – Defines application routes  
+- **resources/** – Contains views and assets  
+- **public/** – Publicly accessible files (CSS, JS, images)  
+- **bootstrap/** – App bootstrapping files  
+- **config/** – Configuration settings  
+
+---
+
+## 9. Screenshots  
+
+### Home Page  
+![Home](screenshots/homepage.png)
+
+### About Page  
+![About](screenshots/about.png)
+
+### Services Page  
+![Services](screenshots/services.png)
+
+### Contact Page  
+![Contact](screenshots/contacts.png)
+
+### Navigation Bar  
+![Navbar](screenshots/navbar.png)
+
+### Footer  
+![Footer](screenshots/footer.png)
+
+### Route Definitions  
+![Routes](screenshots/route.png)
+
+### Controller  
+![Controller](screenshots/controller.png)
+
+### Blade Layout  
+![Blade](screenshots/layout.png)
+
+---
+
+## 10. Problems Encountered  
+
+1. Assets (media) not loading properly 
+2. Page not updating after changes (not included in commit). 
+3. Blade syntax errors  
+
+---
+
+## 11. Solutions  
+
+- Simply put the media folder inside the public folder.  
+- The issue was resolved by checking Git status, adding missing files, committing, and pushing the updates to ensure the changes were included. 
+- Corrected Blade syntax such as missing `@endsection`  
+
+---
+
+## 12. Reflection  
+
+During the development of the Mobloop Company Profile Website, I learned the importance of the MVC architecture in building organized and scalable web applications. MVC separates the application into three main parts: Model, View, and Controller. This separation makes it easier to manage code because each part has its own responsibility. The Model handles the data, the View is responsible for the user interface, and the Controller connects the two by processing requests.
+
+One of the key lessons I learned is the importance of separation of concerns. Instead of placing all logic in one file, Laravel allows developers to distribute tasks properly. This makes debugging easier and improves collaboration since different developers can work on different parts of the system without conflict.
+
+Routes, controllers, and views work together in a structured flow. When a user accesses a URL, the route determines which controller method will handle the request. The controller then processes the request and returns a view. The Blade view displays the content to the user. This flow ensures that the system remains organized and easy to understand.
+
+This architecture can be applied to larger enterprise systems because it promotes scalability and maintainability. Large applications often require multiple developers and complex features, and MVC ensures that the system remains structured. By using MVC, developers can easily add new features, update existing ones, and maintain performance.
+
+Overall, this project helped me understand how professional web applications are structured and how Laravel simplifies development using MVC.
+
+---
+
+## 13. References  
+
+Laravel Documentation. (2024). *Laravel Official Documentation*. https://laravel.com/docs  
+
+PHP Documentation. (2024). *PHP Manual*. https://www.php.net/docs.php  
+
+Mozilla Developer Network. (2024). *MDN Web Docs*. https://developer.mozilla.org  
+
+Tailwind CSS. (2024). *Tailwind Documentation*. https://tailwindcss.com/docs  
+
+---
