@@ -6,14 +6,7 @@
             {{-- Brand + social --}}
             <div class="sm:col-span-2 lg:col-span-1">
                 <a href="{{ route('home') }}" class="flex items-center gap-2.5">
-                    <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-mob-yellow to-mob-green-500">
-                        <svg class="h-5 w-5 text-mob-ink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="5.5" cy="17.5" r="3.2"/>
-                            <circle cx="18.5" cy="17.5" r="3.2"/>
-                            <path d="M15 6h2l2.3 5H12l-3-5H5.5"/>
-                            <path d="M9 6 5.5 14h9"/>
-                        </svg>
-                    </span>
+                    <img src="{{ asset('media/logo1.png') }}" alt="Mobloop Logo" class="h-10 w-auto">
                     <span class="font-display text-xl font-bold text-white">Mob<span class="text-mob-green-400">loop</span></span>
                 </a>
                 <p class="mt-5 max-w-xs text-sm leading-relaxed">

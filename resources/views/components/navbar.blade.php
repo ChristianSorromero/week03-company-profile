@@ -3,7 +3,7 @@
 
         {{-- Logo --}}
         <a href="{{ route('home') }}" class="flex items-center gap-2.5">
-            <img src="/media/logo.png" alt="Mobloop Logo" class="h-16 w-auto">
+            <img src="/media/logo1.png" alt="Mobloop Logo" class="h-16 w-auto">
         </a>
 
         {{-- Desktop nav links --}}

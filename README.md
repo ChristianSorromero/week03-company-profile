@@ -9,6 +9,7 @@
 **Mobloop: A Motorcycle Transport Company Profile Website**
 
 Mobloop is a responsive, mobile-first company profile website for a motorcycle transport startup offering ride-hailing, parcel delivery, food delivery, and business logistics services. Built with **Laravel**, **Blade**, and **Tailwind CSS**, the site presents Mobloop's brand, services, and story through a clean, modern, tech-startup-style interface.
+
 ---
 
 ## 2. Introduction  
@@ -53,21 +54,7 @@ Laravel uses MVC to organize code efficiently, making applications easier to mai
 
 ### Simple Diagram  
 
-```
-Browser
-   │
-   ▼
-Route
-   │
-   ▼
-Controller
-   │
-   ▼
-Blade View
-   │
-   ▼
-Response to Browser
-```
+![Architecture Screenshot](documentation/Architecture-Diagram.png)
 
 ---
 
